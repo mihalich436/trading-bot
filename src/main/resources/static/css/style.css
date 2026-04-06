@@ -1,0 +1,75 @@
+body{
+    font-family: "Arial", serif;
+    font-size: 3.2vw;
+    background-color: #FFFFFA;
+    text-align: center;
+}
+
+.menuLine{
+    text-align: start;
+}
+
+article{
+    column-width: 45vw;
+}
+
+.beatPair{
+    width: 95%;
+    max-width: 700px;
+    border: 0.5vw solid crimson;
+    text-align: center;
+    margin: auto;
+    break-inside: avoid-column;
+}
+
+table{
+    border-collapse: collapse;
+    table-layout: fixed;
+    width: 100%;
+}
+
+input:not([type='hidden']):not(.menuButton), select{
+    font-family: inherit;
+    font-size: 90%;
+    background-color: white;
+    color: black;
+    border: 0.5vw solid black;
+    padding: 0 0;
+    text-align: center;
+    min-width: 90px;
+    width: 90%;
+    max-width: 550px;
+    height: 12vw;
+    max-height: 150px;
+    display: inline;
+}
+
+
+
+input[type="button"]:hover, input[type="submit"]:hover{
+    background-color: black;
+    border: 0.5vw solid black;
+    color: white;
+}
+
+.menuButton{
+    font-family: inherit;
+    font-size: 80%;
+    background-color: lightgrey;
+    color: black;
+    border: 0.5vw solid black;
+    border-radius: 5vw;
+    padding-top: 0;
+    padding-bottom: 0;
+    min-width: 90px;
+    width: 25%;
+    max-width: 550px;
+    height: 16vw;
+    max-height: 150px;
+    display: inline;
+}
+
+table th, table td {
+    padding: 1vw 0;
+    max-width: 550px;
+}
